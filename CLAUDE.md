@@ -58,6 +58,10 @@ Run the script check and the tests before every commit. A new `class_name` needs
 - Build pieces so tests can drive them without a scene change: `JobRun` needs no level, and levels build without a player.
 - Player-facing text is plain and short, in the game's words (jobs, capers, leads, the treasure).
 
+## License
+
+GPL-3.0-or-later, switched from MIT on 2026-11-30 before any release. Files carry no per-file header; `LICENSE` covers them. Vendored and third-party code and assets keep their own licenses and notices. Keep `LICENSE`, `CREDITS.md`, the About page and the snap's `license:` in step.
+
 ## Releases
 
 Pushing to `main` builds the snap and publishes it to the `edge` channel; a GitHub release publishes to `candidate`. Until the `tiptoe` snap is registered in the Snap Store, `PUBLISH` in `snap.yml` is `"false"`, so builds keep the snap as an artifact and publish nothing. The **Windows and macOS** workflow (`desktop.yml`) exports both from Linux. CI injects the server key from the `GAME_SERVER_KEY` secret, so never commit the real key; `SERVER_KEY` stays `defaultkey` in git.

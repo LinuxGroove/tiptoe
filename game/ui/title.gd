@@ -156,6 +156,7 @@ func _show_about() -> void:
 	_col.add_child(t)
 	_col.add_child(LGUi.label("Created by", "NameLabel"))
 	_col.add_child(LGUi.label("Drew VanDine\nKaden VanDine\nKen VanDine"))
+	_col.add_child(LGUi.label("Free software under the GNU General Public License, version 3 or later."))
 	_col.add_child(LGUi.button("Back", _show_main))
 	LGUi.focus_first(_col)
 

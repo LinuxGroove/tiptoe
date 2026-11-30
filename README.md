@@ -69,4 +69,4 @@ else. It never signs in, and with no network nothing is sent. Set
 
 ## License
 
-Code is MIT (see `LICENSE`); assets are CC0 or MIT. See `CREDITS.md`.
+Code is free software under the GNU General Public License, version 3 or later (see `LICENSE`); assets are CC0 or MIT. See `CREDITS.md`. Commits made before 2026-11-30 were published under the MIT license, and copies of them stay under it.
